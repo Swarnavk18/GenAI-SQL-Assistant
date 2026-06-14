@@ -1,0 +1,53 @@
+departments(
+department_id,
+department_name,
+location_id,
+budget
+)
+
+employees(
+employee_id,
+first_name,
+last_name,
+gender,
+email,
+phone,
+hire_date,
+salary,
+department_id,
+manager_id
+)
+
+projects(
+project_id,
+project_name,
+start_date,
+end_date,
+department_id
+)
+
+employee_projects(
+employee_id,
+project_id,
+role,
+assigned_date
+)
+
+attendance(
+attendance_id,
+employee_id,
+attendance_date,
+status
+)
+
+Relationships:
+
+employees.department_id -> departments.department_id
+
+projects.department_id -> departments.department_id
+
+employee_projects.employee_id -> employees.employee_id
+
+employee_projects.project_id -> projects.project_id
+
+attendance.employee_id -> employees.employee_id

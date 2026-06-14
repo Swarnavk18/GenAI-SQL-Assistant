@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+
+.env
+
+logs/query_log.txt
+
+venv/
+.venv/
+
+.idea/
+.vscode/
